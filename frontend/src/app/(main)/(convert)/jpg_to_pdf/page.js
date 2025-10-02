@@ -1,8 +1,9 @@
 import React from 'react'
+import JpgToPdf from './JpgToPdf'
 
 const page = () => {
   return (
-    <div></div>
+    <JpgToPdf />
   )
 }
 

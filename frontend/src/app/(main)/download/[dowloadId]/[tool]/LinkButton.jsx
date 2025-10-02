@@ -4,7 +4,7 @@ import React, { cloneElement } from 'react'
 const LinkButton = ({tool}) => {
   return (
 
-    <Link href={tool.route} className='flex group items-center hover:bg-gray-200 bg-gray-100 px-4 py-2 relative'>
+    <Link href={"/"+tool.route} className='flex group items-center hover:bg-gray-200 bg-gray-100 px-4 py-2 relative'>
         <p className='group-hover:shadow-lg p-2 rounded'>{cloneElement(tool.icon,{w:24,h:24})}</p>
         <p className='text-xs ml-2 font-medium'>{tool.name}</p>
         <div className='absolute right-5'>

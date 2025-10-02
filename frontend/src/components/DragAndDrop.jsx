@@ -47,7 +47,7 @@ const DragAndDrop = ({text,acceptType="application/pdf", onFilesAdded}) => {
         onDragLeave={handleDrag}
         onDragOver={handleDrag}
         onDrop={handleDrop}
-        className={`border-2 border-dashed rounded-xl min-w-sm md:min-w-md min-h-20 text-center cursor-pointer transition ${dragActive ? "border-blue-500 bg-blue-50" : "border-gray-500" }`}
+        className={`border-2 border-dashed rounded-xl min-w-sm md:min-w-md min-h-20 text-center cursor-pointer flex items-center justify-center transition ${dragActive ? "border-blue-500 bg-blue-50" : "border-gray-500" }`}
     >
         <input 
             type="file"

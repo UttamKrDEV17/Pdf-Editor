@@ -68,50 +68,50 @@ const Header = () => {
               <div className="absolute top-full flex-col left-1/2 transform -translate-x-1/2 hidden group-hover:flex bg-transparent min-w-md  z-10">
                 <div className="w-0 h-0 border-l-12 border-r-12 border-b-8 border-transparent border-b-gray-50 flex pt-2 m-auto"></div>
                 <div className="bg-gray-50 p-4">
-                  <ul className="mt-4 flex justify-between">
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer">
+                  <ul className="mt-4 flex justify-between gap-4">
+                    <li className="py-2 px-4">
                       <h3 className="font-semibold text-md text-gray-500">
                         CONVERT TO PDF
                       </h3>
                       <ul>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          <Wordtopdf />
-                          WORD to PDF
-                        </li>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          EXCEL to PDF
-                        </li>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          <Pptxtopdf />
-                          PPT to PDF
-                        </li>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          <Jpgtopdf />
-                          JPG to PDF
-                        </li>
+                        <Link href="word_to_pdf" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                          <Wordtopdf w={20}  h={20}/>
+                          <p>WORD to PDF</p>
+                        </Link>
+                        <Link href="excel_to_pdf" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                         <p>EXCEL to PDF</p>
+                        </Link>
+                        <Link href="pptx_to_pdf" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                          <Pptxtopdf w={20} h={20}/>
+                          <p>PPT to PDF</p>
+                        </Link>
+                        <Link href="jpg_to_pdf" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                          <Jpgtopdf w={20} h={20}/>
+                          <p>JPG to PDF</p>
+                        </Link>
                       </ul>
                     </li>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer">
+                    <li className="py-2 px-4">
                       <h3 className="font-semibold text-md text-gray-500">
                         CONVERT FROM PDF
                       </h3>
                       <ul>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          <Pdftoword />
-                          PDF to WORD
-                        </li>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          <Pdftoexcel />
-                          PDF to EXCEL
-                        </li>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          <Pdftopptx />
-                          PDF to PPT
-                        </li>
-                        <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                          <Pdftojpg />
-                          PDF to JPG
-                        </li>
+                        <Link href="pdf_to_word" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                          <Pdftoword w={20} h={20} />
+                          <p>PDF to WORD</p>
+                        </Link>
+                        <Link href="pdf_to_excel" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                          <Pdftoexcel w={20} h={20} />
+                          <p>PDF to EXCEL</p>
+                        </Link>
+                        <Link href="pdf_to_pptx" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                          <Pdftopptx w={20} h={20} />
+                          <p>PDF to PPT</p>
+                        </Link>
+                        <Link href="pdf_to_jpg" className="py-2 px-4 hover:bg-gray-200 cursor-pointer flex items-center gap-2 rounded">
+                          <Pdftojpg w={20} h={20} />
+                          <p>PDF to JPG</p>
+                        </Link>
                       </ul>
                     </li>
                   </ul>
@@ -132,49 +132,49 @@ const Header = () => {
             <div className="w-0 h-0 border-l-12 border-r-12 border-b-8 border-transparent border-b-gray-50 flex pt-2 m-auto"></div>
             <div className="bg-gray-50 p-4">
               <ul className="mt-4 flex justify-between">
-                <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer">
+                <li className="py-2 px-4">
                   <h3 className="font-semibold text-md text-gray-500">
                     CONVERT TO PDF
                   </h3>
                   <ul>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                      <Wordtopdf />
+                    <Link href="word_to_pdf" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
+                      <Wordtopdf w={20} h={20}/>
                       WORD to PDF
-                    </li>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
+                    </Link>
+                    <Link href="excel_to_pdf" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
                       EXCEL to PDF
-                    </li>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                      <Pptxtopdf />
+                    </Link>
+                    <Link href="pptx_to_pdf" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
+                      <Pptxtopdf w={20} h={20} />
                       PPT to PDF
-                    </li>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                      <Jpgtopdf />
+                    </Link>
+                    <Link href="jpg_to_pdf" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
+                      <Jpgtopdf w={20} h={20} />
                       JPG to PDF
-                    </li>
+                    </Link>
                   </ul>
                 </li>
-                <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer">
+                <li className="py-2 px-4">
                   <h3 className="font-semibold text-md text-gray-500">
                     CONVERT FROM PDF
                   </h3>
                   <ul>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                      <Pdftoword />
+                    <Link href="pdf_to_word" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
+                      <Pdftoword w={20} h={20} />
                       PDF to WORD
-                    </li>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                      <Pdftoexcel />
+                    </Link>
+                    <Link href="pdf_to_excel" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
+                      <Pdftoexcel w={20} h={20} />
                       PDF to EXCEL
-                    </li>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                      <Pdftopptx />
+                    </Link>
+                    <Link href="pdf_to_pptx" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
+                      <Pdftopptx w={20} h={20} />
                       PDF to PPT
-                    </li>
-                    <li className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex">
-                      <Pdftojpg />
+                    </Link>
+                    <Link href="pdf_to_jpg" className="py-2 px-4 hover:bg-gray-100 cursor-pointer flex items-center gap-2 rounded">
+                      <Pdftojpg w={20} h={20} />
                       PDF to JPG
-                    </li>
+                    </Link>
                   </ul>
                 </li>
               </ul>
