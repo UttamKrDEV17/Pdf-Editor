@@ -6,8 +6,11 @@ import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import React, { useEffect, useState } from "react";
 import Extract from "./Extract";
-import SplitView from "@/components/SplitView";
 
+
+const SplitView = dynamic(() => import("@/components/SplitView"), {
+  ssr: false,
+});
 
 
 const SplitPDF = () => {
